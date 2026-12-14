@@ -28,4 +28,4 @@ delimiter ;
 
 call load_foo_test_data();
 
-原文参考：https://stackoverflow.com/questions/5125096/for-loop-example-in-mysql，感谢原作者
+-- 原文参考：https://stackoverflow.com/questions/5125096/for-loop-example-in-mysql，感谢原作者
